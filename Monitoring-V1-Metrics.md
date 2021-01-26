@@ -1,0 +1,40 @@
+Name | Resource Type | Display Resource Type | Unit | PromQL query
+---|---|---|---|---|
+apiserver-request-latency | apiserver | kube-component | ms |
+apiserver-request-count | apiserver | kube-component | number |
+cluster-cpu-usage | cluster | null | percent |
+cluster-cpu-load | cluster | null | number |
+cluster-memory-usage | cluster | null | percent |
+cluster-fs-usage-percent | cluster | null | percent |
+cluster-disk-io | cluster | null | bps |
+cluster-network-io | cluster | null | bps |
+cluster-network-packet | cluster | null | pps |
+controllermanager-queue-depth | controllermanager | kube-component | number |
+etcd-server-leader-sum | etcd | null | number |
+etcd-server-failed-proposal | etcd | null | number |
+etcd-leader-change | etcd | null | number |
+etcd-grpc-client | etcd | null | bps |
+etcd-db-bytes-sum | etcd | null | byte |
+etcd-stream | etcd | null | number |
+etcd-peer-traffic | etcd | null | bps |
+etcd-raft-proposals | etcd | null | number |
+etcd-rpc-rate | etcd | null | ops |
+etcd-disk-operate | etcd | null | seconds |
+etcd-sync-duration | etcd | null | seconds |
+fluentd-input-record-number | fluentd | rancher-component | number |
+fluentd-output-record-number | fluentd | rancher-component | number |
+fluentd-output-errors | fluentd | rancher-component | number |
+fluentd-buffer-queue-length | fluentd | rancher-component | number |
+ingresscontroller-nginx-connection | ingresscontroller | kube-component | number |
+ingresscontroller-request-process-time | ingresscontroller | kube-component | seconds |
+node-cpu-usage | node | null | percent |
+node-cpu-load | node | null | number |
+node-memory-usage | node | null | percent |
+node-fs-usage-percent | node | null | percent |
+node-disk-io | node | null | bps |
+node-network-io | node | null | bps |
+node-network-packet | node | null | pps |
+scheduler-e-2-e-scheduling-latency-seconds-quantile | scheduler | kube-component | seconds |
+scheduler-total-preemption-attempts | scheduler | kube-component | number |
+scheduler-pod-unscheduler | scheduler | kube-component | number |
+
