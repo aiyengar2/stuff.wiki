@@ -2,8 +2,8 @@
 
 #### Graphs
 
-Name | Resource Type | Display Resource Type | Unit | Query
----|---|---|---|---|
+Name | Resource Type | Display Resource Type | Unit
+---|---|---|---|
 apiserver-request-latency | apiserver | kube-component | ms | 
 apiserver-request-count | apiserver | kube-component | number |
 cluster-cpu-usage | cluster | null | percent |
@@ -206,8 +206,8 @@ scheduler-pod-unscheduler | scheduler | kube-component | number |
 
 ### Project Level
 
-Name | Resource Type | Unit | PromQL query
----|---|---|---|
+Name | Resource Type | Unit
+---|---|---|
 container-cpu-usage | container | mcpu |
 container-memory-usage-bytes-sum | container | byte |
 container-disk-io | container | bps |
