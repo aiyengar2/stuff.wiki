@@ -46,7 +46,9 @@ This results in two problems:
 
 v.s. if we maintained them separately, we could update Windows independently and do not need to maintain a ton of patches that need to be resolved on rebases.
 
-### Time Series Used For Node Exporter today
+### Time Series Used For Node Exporter today 
+
+** NOTE: does not include higher-order series that are composed of these metrics **
 
 ```
 node_cpu_seconds_total => windows_cpu_time_total
