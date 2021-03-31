@@ -99,5 +99,3 @@ node_boot_time_seconds
 
 node_exporter_build_info
 ```
-
-Not accounting for current / future differences in labels offered and the meanings behind those labels, which influence the queries that we run to actually collect metrics from either these series directly or higher-order series based on PrometheusRules
