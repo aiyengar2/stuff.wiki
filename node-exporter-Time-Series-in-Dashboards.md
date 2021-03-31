@@ -58,6 +58,7 @@ e.g. do the following necessary hole the same meaning in windows?
 ```
 - expr: sum((node_filesystem_size_bytes{mountpoint="/"} - node_filesystem_free_bytes{mountpoint="/"})) BY (instance)
   record: 'instance:node_filesystem_usage:sum'
+```
 
 or 
 
