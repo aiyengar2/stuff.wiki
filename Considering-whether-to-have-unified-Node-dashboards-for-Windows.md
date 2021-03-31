@@ -46,6 +46,15 @@ This results in two problems:
 
 v.s. if we maintained them separately, we could update Windows independently and do not need to maintain a ton of patches that need to be resolved on rebases.
 
+### Argument 3: Time Required to Investigate
+
+Assuming that we still want to go with this approach, coming up with valid Unified Node dashboards (including Windows metrics) will not be possible in this release.
+
+We would need to:
+- Investigate the missing metrics to see if we can write PromQL queries to calculate them, which will need to be placed in the Windows PrometheusRule recording rules similar to what we did in Monitoring V1
+- If the data needed to compose those metrics is available, we would need to modify the PromQL queries used in the Grafana Dashboards to ensure that they make the right queries for both Windows and Linux for all panels that use them or use higher order series composed from them
+- If the data needed to compose those metrics is not available, we would need to either modify that specific panel to be Linux-only and file an issue with windows-exporter or investigate how we can make a PR to add that metric into upstream ourselves and wait to pull it in.
+
 ### Time Series Used For Node Exporter today 
 
 ** NOTE: does not include higher-order series that are composed of these metrics **
