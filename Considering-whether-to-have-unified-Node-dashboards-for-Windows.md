@@ -49,53 +49,57 @@ v.s. if we maintained them separately, we could update Windows independently and
 ### Time Series Used For Node Exporter today
 
 ```
-node_cpu_seconds_total
+node_cpu_seconds_total => windows_cpu_time_total
 
-node_memory_MemAvailable_bytes
-node_memory_MemTotal_bytes
-node_memory_Buffers_bytes
-node_memory_Cached_bytes
-node_memory_MemFree_bytes
-node_memory_Slab_bytes
+node_load1 => avg_over_time(windows_system_processor_queue_length[1m])
+node_load5 => avg_over_time(windows_system_processor_queue_length[5m])
+node_load15 => avg_over_time(windows_system_processor_queue_length[15m])
 
-node_filesystem_size_bytes
-node_filesystem_free_bytes
-node_filesystem_avail_bytes
-node_filesystem_files
-node_filesystem_files_free
-node_filesystem_readonly
+node_memory_MemAvailable_bytes => windows_os_visible_memory_bytes
+node_memory_MemTotal_bytes => windows_cs_physical_memory_bytes
+node_memory_Buffers_bytes => 
+node_memory_Cached_bytes => 
+node_memory_MemFree_bytes => windows_os_physical_memory_free_bytes
+node_memory_Slab_bytes => 
 
-node_disk_read_bytes_total
-node_disk_written_bytes_total
-node_disk_io_time_seconds_total
-node_disk_io_time_weighted_seconds_total
+node_network_up => 
+node_network_receive_bytes_total => windows_net_bytes_received_total
+node_network_transmit_bytes_total => windows_net_bytes_sent_total
+node_network_receive_errs_total => windows_net_packets_received_errors_total
+node_network_transmit_errs_total => windows_net_packets_outbound_errors_total
+node_network_receive_drop_total => windows_net_packets_received_discarded_total
+node_network_transmit_drop_total => windows_net_packets_outbound_discarded_total
 
-node_network_up
-node_network_receive_bytes_total
-node_network_transmit_bytes_total
-node_network_receive_errs_total
-node_network_transmit_errs_total
-node_network_receive_drop_total
-node_network_transmit_drop_total
+node_disk_read_bytes_total => windows_logical_disk_read_bytes_total
+node_disk_written_bytes_total => windows_logical_disk_write_bytes_total
+node_disk_io_time_seconds_total => windows_logical_disk_reads_total + windows_logical_disk_writes_total
+node_disk_io_time_weighted_seconds_total => 
 
-node_netstat_Tcp_RetransSegs
-node_netstat_Tcp_OutSegs
-node_netstat_TcpExt_TCPSynRetrans
-node_netstat_Tcp_RetransSegs
+node_filesystem_size_bytes => windows_logical_disk_size_bytes
+node_filesystem_free_bytes => windows_logical_disk_free_bytes
+node_filesystem_avail_bytes => 
+node_filesystem_files => 
+node_filesystem_files_free => 
+node_filesystem_readonly => 
 
-node_vmstat_pgpgin
-node_vmstat_pgpgout
-node_vmstat_pgmajfault
+node_netstat_Tcp_RetransSegs => 
+node_netstat_Tcp_OutSegs => 
+node_netstat_TcpExt_TCPSynRetrans => 
+node_netstat_Tcp_RetransSegs => 
 
-node_nf_conntrack_entries
-node_nf_conntrack_entries_limit
+node_vmstat_pgpgin => 
+node_vmstat_pgpgout => 
+node_vmstat_pgmajfault => 
 
-node_timex_offset_seconds
-node_timex_sync_status
+node_nf_conntrack_entries => 
+node_nf_conntrack_entries_limit => 
 
-node_textfile_scrape_error
+node_timex_offset_seconds => 
+node_timex_sync_status => 
 
-node_boot_time_seconds
+node_textfile_scrape_error => 
 
-node_exporter_build_info
+node_boot_time_seconds => 
+
+node_exporter_build_info => 
 ```
