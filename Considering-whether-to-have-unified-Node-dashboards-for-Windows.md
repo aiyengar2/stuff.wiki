@@ -7,7 +7,7 @@ Both [node-exporter](https://github.com/prometheus/node_exporter/blob/master/MAI
 Therefore, there are three problems:
 1. To assume that every series has an equivalent is not a valid assumption today since there are series that are node-exporter exclusive.
 1. Even for series that are roughly equivalent, assuming series offered by two completely different exporters will maintain parity with each other w.r.t. the semantics is a strong assumption
-2. Even for series that are roughly equivalent and have the same meaning, assuming the labels offered by those series will maintain parity with each other w.r.t. availability & semantics is an extremely strong assumption.
+2. Even for series that are roughly equivalent and have the same meaning, assuming the labels offered by those series will maintain parity with each other w.r.t. what the labels are and what they mean is an extremely strong assumption.
 
 e.g. do the following necessary recorded series hold the same meaning in windows?
 
